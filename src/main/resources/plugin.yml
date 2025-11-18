@@ -1,0 +1,13 @@
+name: joyfe
+version: '1.0-SNAPSHOT'
+main: me.javierdz.joyfe.Joyfe
+api-version: '1.21'
+load: STARTUP
+authors: [ Javierdz ]
+
+commands:
+  tpa:
+    description: Main command for Joyfe plugin
+    usage: /<command>
+    aliases: [ teleportask, teleportrequest ]
+
