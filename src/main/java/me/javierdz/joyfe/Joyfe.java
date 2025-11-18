@@ -3,6 +3,7 @@ package me.javierdz.joyfe;
 import me.javierdz.joyfe.handlers.chatHandler;
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.java.JavaPlugin;
+import org.jetbrains.annotations.NotNull;
 
 
 public final class Joyfe extends JavaPlugin {
@@ -22,6 +23,7 @@ public final class Joyfe extends JavaPlugin {
     @Override
     public void onLoad() {
     }
+    @NotNull
     public static void registerCommands() {
         Bukkit.getServer().getPluginCommand("tpa").setExecutor(new me.javierdz.joyfe.commands.tpa());
     }
